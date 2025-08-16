@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Real-Time Pollution/Weather Tracker</title>
+  
+  <link rel="stylesheet" href="style.css">
+  <!-- Weather Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/weather-icons/2.0.10/css/weather-icons.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/weather-icons/2.0.10/css/weather-icons.min.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <base href="/">  <!-- Add this line -->
+</head>
+<body>
+  <div class="container">
+    <h1>Real-Time Pollution & Weather Tracker</h1>
+    <div class="search-box">
+      <input type="text" id="location-input" placeholder="Enter city name">
+      <button id="search-btn">Search</button> 
+      <button id="theme-toggle" aria-label="Toggle theme">🌙</button>
+      
+    </div>
+    
+    <div class="data-container">
+      <div class="weather-data">
+        <h2>Weather Information</h2>
+        <div id="weather-info"></div>
+      </div>
+      
+      <div class="pollution-data">
+        <h2>Air Quality Information</h2>
+        <div id="pollution-info"></div>
+      </div>
+    </div>
+  </div>
+  <div id="loading-indicator" style="display: none;">
+  Loading data... <span class="spinner"></span>
+</div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
